@@ -1,0 +1,217 @@
+*body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* NAVBAR STYLES */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #f5f5f5;
+}
+
+.nav-ul-link{
+    margin: 0;
+    padding: 0;
+}
+
+.nav-ul-link{
+    display:flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.nav-ul-link li a{
+    text-decoration: none;
+    color: darkgreen;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-ul-link li a:hover{
+    color: lightgreen;
+    transition: 0.3s;
+}
+
+/* LOGO STYLES */
+
+.logo img{
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+/* ABOUT us */
+
+.about-us{
+   display: flex; 
+    align-items: flex-start;
+    justify-content: center;
+    padding: 50px;
+    flex-direction: row;
+
+  
+}
+.heading{
+    font-size: 36px;
+    color: darkgreen;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+}
+
+.para{
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 0;
+    max-width: 600px;
+}
+
+.about-text{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 600px;
+}
+
+.heading{
+    font-size: 36px;
+    color: darkgreen;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 12px;
+}
+
+.girl-image{
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    margin-left: 50px;
+}
+
+/* EARINGS section */
+.product-section{
+    padding: 50px;
+  text-align: center;
+}
+
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card{
+    background: #fff;
+    border-radius: 12px;
+    padding:15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3{
+    margin: 10px 0 5px 0;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card p{
+    color:green;
+    font-weight: bold;
+}
+
+.aura{
+    color: darkgreen;
+    font-weight: bold;
+    font-size: 24px;
+    margin-top: 10px;
+    
+}
+
+.para{
+    max-width: 700px;
+    margin: 0 auto 40px;
+
+}
+
+/* CONTACT SECTION */
+
+.contact-section{
+    padding:60px 20px;
+    background: #fff;
+    text-align: center;
+}
+
+.contact-section h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+    
+}
+
+.contact-text{
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+
+}
+
+.contact-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:40px;
+    max-width: 1000px;
+    margin: auto;
+}
+.contact-info h3{
+    margin-bottom: 15px;
+
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.contact-form button{
+    background: green;
+    color: white;
+    padding: 12px;
+    border:none;
+    border-radius: 8px;
+    cursor:pointer;
+    font-size: 16px;
+
+}
+
+.contact-form button:hover{
+    background: darkgreen;
+}
+
